@@ -1,20 +1,20 @@
 {
-  "name": "openbb_cftc",
-  "package": "openbb-cftc",
-  "version": "1.0.0",
-  "title": "مكتبة openbb_cftc — مكتبة openbb_cftc للغة APL للغة APL",
-  "description": "مكتبة openbb_cftc للغة APL. كلمات عربية للغة APL تلف حزمة openbb_cftc.",
-  "entry": "openbb_cftc_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "openbb-cftc"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "openbb_cftc"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-openbb_cftc"
+ "name": "openbb_cftc",
+ "package": "openbb-cftc",
+ "version": "1.0.0",
+ "title": "مكتبة openbb_cftc للغة APL",
+ "description": "مكتبة openbb_cftc للغة APL. كلمات عربية للغة APL تلف حزمة openbb_cftc.",
+ "entry": "openbb_cftc_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "openbb-cftc"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "openbb_cftc"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-openbb_cftc"
 }
